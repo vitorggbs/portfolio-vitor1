@@ -1,39 +1,32 @@
-# Olá, eu sou o Vitor Gabriel 👋
+# Portfólio Pessoal — Vitor Gabriel
 
-Estudante de **Ciência e Tecnologia com ênfase em Computação** na **UFRN** (Natal - RN) e desenvolvedor em formação, com foco em **desenvolvimento Web, Back-end e Full Stack**.
+Código-fonte do meu portfólio pessoal, desenvolvido para centralizar minha trajetória acadêmica, habilidades técnicas e principais projetos na área de tecnologia.
 
-> 💼 **Em busca de oportunidade:** estou aberto a vagas de **estágio** ou **desenvolvedor júnior** na área de tecnologia (presencial em Natal/RN ou remoto).
-
-🔗 **Portfólio online:** [vitorggbs.github.io/portfolio-vitor1](https://vitorggbs.github.io/portfolio-vitor1/)
+🔗 **Acesse online:** [vitorggbs.github.io/portfolio-vitor1](https://vitorggbs.github.io/portfolio-vitor1/)
 
 ---
 
-## Sobre mim
+## O que tem no site
 
-- 🎓 Graduando em **Ciência e Tecnologia com ênfase em Computação** na UFRN.
-- 💻 Formação técnica em **Programador de Sistemas** e Ensino Médio integrado ao Técnico em Administração.
-- 🚀 Aprendo construindo projetos reais de sistemas web completos com banco de dados a aplicações desktop e automações.
-
----
-
-## Tecnologias
-
-- **Front-end:** HTML5, CSS3, JavaScript, React.js, Bootstrap
-- **Back-end:** PHP, Python, Ruby, Ruby on Rails, Sinatra
-- **Banco de Dados:** MySQL, SQLite
-- **Versionamento:** Git, GitHub
+- **Apresentação:** resumo profissional, formação em Ciência e Tecnologia (ênfase em Computação) na UFRN e links diretos de contato.
+- **Sobre & Habilidades:** visão geral das linguagens, bancos de dados e ferramentas que utilizo.
+- **Projetos:** vitrine com os principais sistemas e aplicações desenvolvidos, com links para os repositórios.
+- **Layout Responsivo:** interface adaptada para desktop e celular, com animações e tela de carregamento.
 
 ---
 
-## Projetos em destaque
+## Tecnologias utilizadas neste projeto
 
-- **[FarmaCerta](https://github.com/vitorggbs/farmacia)** — Sistema web de gestão para farmácias com controle de estoque, vendas, recibos e perfis de acesso (`PHP`, `MySQL`, `JavaScript`, `Bootstrap`).
-- **[Contas em Dia](https://github.com/vitorggbs/contas-em-dia)** — Aplicação desktop para controle de contas a pagar e a receber, com registro de pagamentos e relatórios mensais para pequenos negócios (`Python`, `Tkinter`, `SQLite`).
-- **[Site dos Namorados](https://github.com/vitorggbs/sitenamorados)** — Página web interativa focada em animações e experiência visual (`HTML`, `CSS`, `JavaScript`).
+- **React.js** — interface organizada em componentes modulares (`Hero`, `About`, `Skills`, `Projects`, `Contact`, `Navbar`, `Footer` e `Loader`)
+- **Vite** — build e empacotamento
+- **Bootstrap & CSS3** — estilização, responsividade e animações
+- **GitHub Pages** — hospedagem
 
 ---
 
 ## Contato
 
-- 📧 **E-mail:** [vitor.figueiredo.136@ufrn.edu.br](mailto:vitor.figueiredo.136@ufrn.edu.br)
-- 🐙 **GitHub:** [github.com/vitorggbs](https://github.com/vitorggbs)
+Aberto a oportunidades de **estágio** ou **júnior** em Desenvolvimento, QA/Testes, Dados e TI.
+
+- **LinkedIn:** [linkedin.com/in/vitor-gabriel-4067a938b](https://linkedin.com/in/vitor-gabriel-4067a938b)
+- **E-mail:** [vitor.figueiredo.136@ufrn.edu.br](mailto:vitor.figueiredo.136@ufrn.edu.br)

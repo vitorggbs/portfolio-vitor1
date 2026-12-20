@@ -11,8 +11,8 @@ Estudante de **Ciência e Tecnologia com ênfase em Computação** na **UFRN** (
 ## Sobre mim
 
 - 🎓 Graduando em **Ciência e Tecnologia com ênfase em Computação** na UFRN.
-- 💻 Formação técnica em **Programador de Sistemas** (200h) e Ensino Médio integrado ao Técnico em Administração.
-- 🚀 Aprendo construindo projetos reais — de sistemas web completos com banco de dados a aplicações desktop e automações.
+- 💻 Formação técnica em **Programador de Sistemas** e Ensino Médio integrado ao Técnico em Administração.
+- 🚀 Aprendo construindo projetos reais de sistemas web completos com banco de dados a aplicações desktop e automações.
 
 ---
 

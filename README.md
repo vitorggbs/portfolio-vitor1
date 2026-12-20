@@ -1,6 +1,6 @@
 # Olá, eu sou o Vitor Gabriel 👋
 
-Estudante de **Ciência e Tecnologia com ênfase em Computação** na **UFRN** (Natal — RN) e desenvolvedor em formação, com foco em **desenvolvimento Web, Back-end e Full Stack**.
+Estudante de **Ciência e Tecnologia com ênfase em Computação** na **UFRN** (Natal - RN) e desenvolvedor em formação, com foco em **desenvolvimento Web, Back-end e Full Stack**.
 
 > 💼 **Em busca de oportunidade:** estou aberto a vagas de **estágio** ou **desenvolvedor júnior** na área de tecnologia (presencial em Natal/RN ou remoto).
 

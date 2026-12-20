@@ -24,7 +24,7 @@ function About() {
                 tecnologia.
               </p>
               <p className="mb-0">
-                Tenho interesse em desenvolvimento web e back-end.
+                Tenho interesse em desenvolvimento de software & web, análise de dados e QA.
               </p>
               <span className="paper-sign">— Vitor</span>
             </div>
